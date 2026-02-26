@@ -337,7 +337,7 @@ export default function Home() {
         <div className="video-section">
           <div className="video-wrapper">
             <video controls autoPlay muted>
-              <source src="" type="video/mp4" />
+              <source src="https://files.catbox.moe/j94kac.mp4" type="video/mp4" />
             </video>
           </div>
         </div>
